@@ -369,7 +369,7 @@ const pk=[
   {n:'Taxipakket',p:800,per:'4 uur rijles (60 min) + praktijkexamen',f:['4 uur rijles (60 min per uur)','Inclusief praktijkexamen','Praktijkgerichte taxibegeleiding']}
 ];
 const eur=n=>'€ '+n.toLocaleString('nl-NL');
-document.getElementById('prices').innerHTML=pk.map(x=><div class="pk${x.hot?' hot':''}">${x.hot?<span class="tag">${x.hot}</span>:''}<h3>${x.n}</h3><div class="pr">${eur(x.p)}</div><div class="per">${x.per}</div><ul>${x.f.map(i=><li>${i}</li>).join('')}</ul><a class="btn ${x.hot?'p':'g'}" href="#contact">Aanvragen</a></div>).join('');
+document.getElementById('prices').innerHTML=pk.map(x=>'<div class="pk"><div class="per">'+x.per+'</div><h3>'+x.n+'</h3><div class="pr">'+eur(x.p)+'</div><ul>'+x.f.map(i=>'<li>'+i+'</li>').join('')+'</ul><a class="btn" href="#contact">Aanvragen</a></div>').join('');
 const st=[
   ['Gratis proefles','We rijden een uur samen en maken een persoonlijk lesplan.'],
   ['Theorie-examen','Haal je theoriecertificaat bij het CBR. Het blijft 1,5 jaar geldig.'],
