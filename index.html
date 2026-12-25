@@ -362,13 +362,14 @@ footer a:hover{color:#fff}
 {
 const PRICE=55,EXAM=320;
 const pk=[
-{n:'10 Lessen pakket',p:845,per:'Herexamen pakket',f:['10 lessen','Inclusief praktijkexamen','Voordelig pakket']},
-{n:'20 Lessen pakket',p:1380,per:'Voor de ervaren leerling',f:['20 lessen','Inclusief praktijkexamen','Duidelijke opbouw']},
-{n:'30 Lessen pakket',p:1890,per:'Voor de vlotte leerling',f:['30 lessen','Inclusief praktijkexamen','Meest gekozen']},
-{n:'40 Lessen pakket',p:2380,per:'Voor de gemiddelde leerling',f:['40 lessen','Inclusief praktijkexamen','Uitgebreide voorbereiding']},
+  {n:'10 Lessen pakket',p:845,per:'Herexamen pakket',f:['10 lessen','Inclusief praktijkexamen','Voordelig pakket']},
+  {n:'20 Lessen pakket',p:1380,per:'Voor de ervaren leerling',f:['20 lessen','Inclusief praktijkexamen','Duidelijke opbouw']},
+  {n:'30 Lessen pakket',p:1890,per:'Voor de vlotte leerling',f:['30 lessen','Inclusief praktijkexamen','Meest gekozen']},
+  {n:'40 Lessen pakket',p:2380,per:'Voor de gemiddelde leerling',f:['40 lessen','Inclusief praktijkexamen','Uitgebreide voorbereiding']},
+  {n:'Taxipakket',p:800,per:'4 uur rijles (60 min) + praktijkexamen',f:['4 uur rijles (60 min per uur)','Inclusief praktijkexamen','Praktijkgerichte taxibegeleiding']}
 ];
 const eur=n=>'€ '+n.toLocaleString('nl-NL');
-document.getElementById('prices').innerHTML=pk.map(x=>`<div class="pk${x.hot?' hot':''}">${x.hot?`<span class="tag">${x.hot}</span>`:''}<h3>${x.n}</h3><div class="pr">${eur(x.p)}</div><div class="per">${x.per}</div><ul>${x.f.map(f=>`<li>${f}</li>`).join('')}</ul><a class="btn" href="#contact">Kies ${x.n}</a></div>`).join('');
+document.getElementById('prices').innerHTML=pk.map(x=><div class="pk${x.hot?' hot':''}">${x.hot?<span class="tag">${x.hot}</span>:''}<h3>${x.n}</h3><div class="pr">${eur(x.p)}</div><div class="per">${x.per}</div><ul>${x.f.map(i=><li>${i}</li>).join('')}</ul><a class="btn ${x.hot?'p':'g'}" href="#contact">Aanvragen</a></div>).join('');
 
 const st=[
   ['Gratis proefles','We rijden een uur samen en maken een persoonlijk lesplan.'],
