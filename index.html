@@ -362,10 +362,10 @@ footer a:hover{color:#fff}
 {
 const PRICE=55,EXAM=320;
 const pk=[
- {n:'Losse les',p:PRICE,per:'schakel: €55 · automaat: €60',f:['Proefles: €50','Ophalen en thuisbrengen','Rustige, duidelijke uitleg']},
-{n:'Start 20',p:1490,per:'20 lessen + praktijkexamen',f:['Praktijkexamen: €320','Herexamen: €320','Persoonlijk lesplan']},
-{n:'Compleet 30',p:2090,per:'30 lessen + praktijkexamen',f:['BNOR-examen: €370','Faalangstexamen: €445','CBR-praktijkexamen inbegrepen']},
-{n:'Taxipakket',p:0,per:'Op aanvraag — maatwerk taxi',f:['Praktijkbegeleiding voor taxi','Afgestemd op CBR-taxiritten','Persoonlijk lesplan']},
+{n:'10 Lessen pakket',p:845,per:'Herexamen pakket',f:['10 lessen','Inclusief praktijkexamen','Voordelig pakket']},
+{n:'20 Lessen pakket',p:1380,per:'Voor de ervaren leerling',f:['20 lessen','Inclusief praktijkexamen','Duidelijke opbouw']},
+{n:'30 Lessen pakket',p:1890,per:'Voor de vlotte leerling',f:['30 lessen','Inclusief praktijkexamen','Meest gekozen']},
+{n:'40 Lessen pakket',p:2380,per:'Voor de gemiddelde leerling',f:['40 lessen','Inclusief praktijkexamen','Uitgebreide voorbereiding']},
 ];
 const eur=n=>'€ '+n.toLocaleString('nl-NL');
 document.getElementById('prices').innerHTML=pk.map(x=>`<div class="pk${x.hot?' hot':''}">${x.hot?`<span class="tag">${x.hot}</span>`:''}<h3>${x.n}</h3><div class="pr">${eur(x.p)}</div><div class="per">${x.per}</div><ul>${x.f.map(f=>`<li>${f}</li>`).join('')}</ul><a class="btn" href="#contact">Kies ${x.n}</a></div>`).join('');
