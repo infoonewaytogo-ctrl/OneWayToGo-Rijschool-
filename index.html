@@ -360,12 +360,12 @@ footer a:hover{color:#fff}
 
 <script>
 {
-const PRICE=62,EXAM=295;
+const PRICE=55,EXAM=320;
 const pk=[
-  {n:'Losse les',p:PRICE,per:'per les van 60 min',f:['Les in schakel of automaat','Ophalen en thuisbrengen','Betalen per les']},
-  {n:'Start 20',p:1490,per:'20 lessen + praktijkexamen',f:['Gratis proefles','CBR-praktijkexamen inbegrepen','Voortgangsoverzicht na elke les'],l:20},
-  {n:'Compleet 30',p:2090,per:'30 lessen + praktijkexamen',f:['Gratis proefles','Tussentijdse toets (TTT)','CBR-praktijkexamen inbegrepen','Examenroutes oefenen'],hot:'Meest gekozen',l:30},
-  {n:'Zorgeloos 40',p:2690,per:'40 lessen + praktijkexamen',f:['Gratis proefles','Tussentijdse toets (TTT)','CBR-praktijkexamen inbegrepen','Herexamen met korting'],l:40}
+ {n:'Losse les',p:PRICE,per:'schakel: €55 · automaat: €60',f:['Proefles: €50','Ophalen en thuisbrengen','Rustige, duidelijke uitleg']},
+{n:'Start 20',p:1490,per:'20 lessen + praktijkexamen',f:['Praktijkexamen: €320','Herexamen: €320','Persoonlijk lesplan']},
+{n:'Compleet 30',p:2090,per:'30 lessen + praktijkexamen',f:['BNOR-examen: €370','Faalangstexamen: €445','CBR-praktijkexamen inbegrepen']},
+{n:'Taxipakket',p:0,per:'Op aanvraag — maatwerk taxi',f:['Praktijkbegeleiding voor taxi','Afgestemd op CBR-taxiritten','Persoonlijk lesplan']},
 ];
 const eur=n=>'€ '+n.toLocaleString('nl-NL');
 document.getElementById('prices').innerHTML=pk.map(x=>`<div class="pk${x.hot?' hot':''}">${x.hot?`<span class="tag">${x.hot}</span>`:''}<h3>${x.n}</h3><div class="pr">${eur(x.p)}</div><div class="per">${x.per}</div><ul>${x.f.map(f=>`<li>${f}</li>`).join('')}</ul><a class="btn" href="#contact">Kies ${x.n}</a></div>`).join('');
